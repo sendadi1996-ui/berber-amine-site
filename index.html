@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Berber Amine — صالون الحلاقة بالصخيرات | بطاقة الولاء</title>
+<meta name="description" content="صالون حلاقة Berber Amine بالصخيرات — قصّات عصرية، تحديد اللحية، حلاقة تقليدية. بطاقة الولاء: 7 حلاقات والحلاقة الثامنة فابور.">
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;500;600;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#c9a227;--gold2:#e8c766;--dark:#0b0b0d;--card:#141417;--line:#2a2a30;--txt:#f3f0e9;--mut:#9a958c}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--dark);color:var(--txt);font-family:Tajawal,system-ui,sans-serif;line-height:1.8;-webkit-tap-highlight-color:transparent}
+h1,h2,h3,.brand{font-family:'El Messiri',serif}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#171308;border:0;border-radius:12px;padding:13px 20px;font-family:Tajawal;font-weight:800;font-size:.95rem;text-decoration:none;cursor:pointer;text-align:center}
+.btn.ghost{background:transparent;border:1px solid var(--gold);color:var(--gold2)}
+.btn:active{opacity:.85}
+/* hero */
+.hero{position:relative;min-height:78vh;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(rgba(8,8,10,.78),rgba(8,8,10,.93)),url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1600&q=80') center/cover}
+.hero .in{padding:40px 18px}
+.logo{width:88px;height:88px;border-radius:50%;border:2px solid var(--gold);object-fit:cover;margin-bottom:14px;background:#111}
+.hero h1{font-size:2.1rem;letter-spacing:.5px}
+.hero .sub{color:var(--gold2);font-size:.95rem;margin-top:6px;letter-spacing:1px}
+.hero p{color:#cfc9bd;margin-top:12px;font-size:.95rem;max-width:520px;margin-inline:auto}
+.hero .acts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.hero .acts .btn{flex:1 1 190px}
+/* sections */
+section{padding:46px 0;border-top:1px solid var(--line)}
+.sec-h{text-align:center;margin-bottom:26px}
+.sec-h span{color:var(--gold);font-size:.72rem;letter-spacing:3px;font-family:Tajawal}
+.sec-h h2{font-size:1.55rem;margin-top:6px}
+.sec-h p{color:var(--mut);font-size:.9rem;margin-top:8px}
+/* services */
+.svc{display:grid;grid-template-columns:1fr;gap:12px}
+.s{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+.s .n{font-family:'El Messiri';color:var(--gold);font-size:1.25rem;min-width:34px}
+.s b{font-size:1rem}
+.s p{color:var(--mut);font-size:.85rem;margin-top:3px}
+/* loyalty */
+.loyal{background:radial-gradient(circle at 50% 0%,#1c1a12,#0e0e10 70%);border-top:1px solid var(--line)}
+.form{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+label{display:block;color:var(--mut);font-size:.8rem;margin:10px 0 5px}
+input,select{width:100%;background:#0b0b0e;border:1px solid var(--line);color:var(--txt);border-radius:11px;padding:12px;font-family:Tajawal;font-size:.95rem;outline:none}
+input:focus,select:focus{border-color:var(--gold)}
+.ticket{position:relative;background:linear-gradient(160deg,#17150e,#0f0f11);border:1px solid var(--gold);border-radius:18px;padding:20px;box-shadow:0 16px 40px rgba(201,162,39,.12)}
+.ticket:before{content:'';position:absolute;inset:6px;border:1px dashed rgba(201,162,39,.35);border-radius:14px;pointer-events:none}
+.tk-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.tk-top b{font-family:'El Messiri';font-size:1.1rem}
+.tk-top .code{font-family:monospace;font-size:.85rem;color:var(--gold2);border:1px solid var(--line);border-radius:8px;padding:4px 9px;background:#0b0b0e}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:18px 0 12px}
+.slot{aspect-ratio:1;border-radius:50%;border:2px dashed #3a3a42;display:flex;align-items:center;justify-content:center;font-size:1.15rem;color:#3a3a42;background:#0b0b0e}
+.slot.on{border:2px solid var(--gold);color:#171308;background:linear-gradient(135deg,var(--gold),var(--gold2));border-style:solid}
+.slot.free{border-color:var(--gold);color:var(--gold2);font-size:.62rem;text-align:center;line-height:1.2;padding:4px}
+.slot.free.win{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#171308;font-weight:800}
+.prog{height:7px;background:#0b0b0e;border-radius:6px;overflow:hidden;border:1px solid var(--line)}
+.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold2));width:0;transition:width .4s}
+.tk-foot{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:.82rem;color:var(--mut)}
+.qr{display:block;margin:16px auto 6px;background:#fff;padding:8px;border-radius:12px;width:150px;height:150px}
+.hint{text-align:center;color:var(--mut);font-size:.76rem}
+.tabs{display:flex;gap:8px;justify-content:center;margin-bottom:16px}
+.tab{background:var(--card);border:1px solid var(--line);color:var(--mut);border-radius:20px;padding:8px 16px;font-size:.82rem;cursor:pointer}
+.tab.on{background:#241f10;border-color:var(--gold);color:var(--gold2);font-weight:700}
+/* barber */
+.cust{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px;margin-bottom:8px}
+.cust b{font-size:.92rem}
+.cust i{font-style:normal;color:var(--mut);font-size:.75rem;display:block}
+.mini{background:#241f10;border:1px solid var(--gold);color:var(--gold2);border-radius:9px;padding:7px 11px;font-size:.76rem;font-weight:700;cursor:pointer;white-space:nowrap}
+.mini.red{border-color:#7a2b2b;color:#ff9b9b;background:#1d0f0f}
+/* social + map */
+.social{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.social a{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 8px;text-align:center;text-decoration:none;color:var(--txt);font-size:.82rem}
+.social a span{display:block;font-size:1.4rem;margin-bottom:4px}
+.mapbox{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:14px}
+iframe{width:100%;height:280px;border:0;display:block}
+.info{display:flex;flex-direction:column;gap:9px;margin-top:14px}
+.info div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:.88rem;color:#d9d4c9}
+.info div b{color:var(--gold2);display:block;font-size:.75rem;letter-spacing:1px;margin-bottom:2px}
+footer{text-align:center;padding:26px 16px 40px;color:#5c5850;font-size:.75rem;border-top:1px solid var(--line)}
+.warn{background:#1a130a;border:1px solid #4a3512;border-radius:12px;padding:12px;color:#e8d3a8;font-size:.82rem;margin-top:12px}
+.hide{display:none!important}
+.toast{position:fixed;bottom:18px;right:50%;transform:translateX(50%);background:#17150e;border:1px solid var(--gold);color:var(--gold2);padding:12px 18px;border-radius:12px;font-size:.85rem;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+@media(min-width:640px){.svc{grid-template-columns:1fr 1fr}.slots{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="in">
+    <img class="logo" src="https://media.base44.com/images/public/6af3a48bd7eb69f4ce946db8/4415e779e_logo.png/v1/fit/w_180,h_180/4415e779e_logo.png" alt="Berber Amine">
+    <h1>Berber Amine</h1>
+    <div class="sub">صالون الحلاقة · الصخيرات</div>
+    <p>قصّات رجالية عصرية، لحية مضبوطة، ولمسة باربر أصيلة — وبطاقة ولاء كتخليك تربح الحلاقة الثامنة فابور.</p>
+    <div class="acts">
+      <a class="btn" href="#loyalty">🎟️ بطاقة الولاء</a>
+      <a class="btn ghost" href="https://wa.me/212616655918" target="_blank" rel="noopener">💬 واتساب الصالون</a>
+    </div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-h"><span>SERVICES</span><h2>خدمات الصالون</h2><p>خدمة دقيقة، أدوات معقّمة، واهتمام بالتفاصيل.</p></div>
+    <div class="svc">
+      <div class="s"><div class="n">01</div><div><b>قصّات عصرية</b><p>تشكيل القصة حسب شكل الوجه وذوقك.</p></div></div>
+      <div class="s"><div class="n">02</div><div><b>تحديد اللحية</b><p>خطوط نظيفة وتحديد دقيق بالموس.</p></div></div>
+      <div class="s"><div class="n">03</div><div><b>حلاقة تقليدية</b><p>حلاقة بالموس مع كمادات ساخنة.</p></div></div>
+      <div class="s"><div class="n">04</div><div><b>عناية وتنظيف</b><p>تنظيف الوجه وتشذيب الحواجب والأنف.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="loyalty" class="loyal">
+  <div class="wrap">
+    <div class="sec-h"><span>LOYALTY CARD</span><h2>بطاقة الولاء</h2><p>7 حلاقات مدفوعة = الحلاقة الثامنة فابور 🎁</p></div>
+
+    <div class="tabs">
+      <div class="tab on" id="tabCust">🎟️ بطاقتي</div>
+      <div class="tab" id="tabBarber">✂️ لوحة الحلاق</div>
+    </div>
+
+    <!-- CUSTOMER -->
+    <div id="custView">
+      <div id="loginBox" class="form">
+        <b style="font-family:'El Messiri';font-size:1.05rem">افتح بطاقتك</b>
+        <p style="color:#9a958c;font-size:.82rem;margin-top:4px">دخل سميتك ورقم تيليفونك — البطاقة كتبقى معاك فهاد الجهاز.</p>
+        <label>الاسم الكامل</label>
+        <input id="inName" placeholder="مثال: محمد العلمي" autocomplete="name">
+        <label>رقم الهاتف</label>
+        <input id="inPhone" type="tel" inputmode="tel" placeholder="06XXXXXXXX" autocomplete="tel">
+        <button class="btn" id="btnOpen" style="width:100%;margin-top:14px">افتح بطاقتي</button>
+        <div class="hint" id="loginMsg" style="margin-top:10px"></div>
+      </div>
+
+      <div id="cardBox" class="hide">
+        <div class="ticket">
+          <div class="tk-top">
+            <div><b id="cName">—</b><div style="font-size:.76rem;color:#9a958c" id="cPhone">—</div></div>
+            <div class="code" id="cCode">———</div>
+          </div>
+          <div class="slots" id="slots"></div>
+          <div class="prog"><i id="progBar"></i></div>
+          <div class="tk-foot"><span id="cStatus">—</span><span id="cVisits">0 زيارة</span></div>
+          <img class="qr" id="cQr" alt="QR" src="">
+          <div class="hint">وري هاد الكود للحلاق مع كل زيارة</div>
+        </div>
+        <div style="display:flex;gap:8px;margin-top:12px">
+          <button class="btn ghost" id="btnRefresh" style="flex:1">🔄 تحديث البطاقة</button>
+          <button class="btn ghost" id="btnLogout" style="flex:0 0 auto">خروج</button>
+        </div>
+        <div class="warn">الحلاق هو اللي كيختم الزيارة من لوحة الحلاق. الطوابع ما كتزادش من هنا.</div>
+      </div>
+    </div>
+
+    <!-- BARBER -->
+    <div id="barberView" class="hide">
+      <div id="pinBox" class="form">
+        <b style="font-family:'El Messiri';font-size:1.05rem">لوحة الحلاق</b>
+        <p style="color:#9a958c;font-size:.82rem;margin-top:4px">هاد الجزء خاص بالحلاق فقط.</p>
+        <label>الرمز السري</label>
+        <input id="inPin" type="password" inputmode="numeric" placeholder="••••">
+        <button class="btn" id="btnPin" style="width:100%;margin-top:12px">دخول</button>
+        <div class="hint" id="pinMsg" style="margin-top:10px"></div>
+      </div>
+
+      <div id="barberPanel" class="hide">
+        <div class="form">
+          <b style="font-family:'El Messiri';font-size:1.02rem">ختم زيارة</b>
+          <label>رقم هاتف الزبون</label>
+          <input id="bPhone" type="tel" inputmode="tel" placeholder="06XXXXXXXX">
+          <div style="display:flex;gap:8px;margin-top:10px">
+            <button class="btn" id="btnStamp" style="flex:1">+ طابع</button>
+            <button class="btn ghost" id="btnRedeem" style="flex:1">🎁 حلاقة فابور</button>
+          </div>
+          <button class="btn" id="btnScan" style="width:100%;margin-top:8px;background:#16233a;color:#e8c766;border:1px solid #c9a227">📷 سكان كود الزبون (كاميرا)</button>
+          <div id="scanBox" class="hide" style="margin-top:10px;text-align:center">
+            <video id="scanVid" playsinline style="width:100%;max-width:340px;border-radius:12px;border:1px solid #2a2a30"></video>
+            <canvas id="scanCv" class="hide"></canvas>
+            <div class="hint" id="scanMsg">وجه الكاميرا على كود الزبون…</div>
+            <button class="mini red" id="scanStop" style="margin-top:8px">وقف السكان</button>
+          </div>
+          <div class="hint" id="bMsg" style="margin-top:10px"></div>
+        </div>
+        <div class="form" style="margin-top:14px;border-color:#c9a227">
+          <b style="font-family:'El Messiri';font-size:1.02rem">💾 نسخة احتياطية</b>
+          <div class="hint" style="margin-top:4px">الزبناء والطوابع والرسائل — محفوظة عندك فهاد الجهاز وفواتساب الأمين.</div>
+          <div style="display:flex;gap:8px;margin-top:10px">
+            <button class="btn ghost" id="btnBackupJson" style="flex:1">📥 تحميل الملف</button>
+            <button class="btn" id="btnBackupWa" style="flex:1">📲 صيفط للواتساب</button>
+          </div>
+          <div class="hint" id="bkMsg" style="margin-top:8px"></div>
+        </div>
+        <div style="margin-top:14px">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+            <b style="font-family:'El Messiri'">الزبناء</b>
+            <button class="mini" id="btnList">🔄 تحديث اللائحة</button>
+          </div>
+          <input id="bSearch" placeholder="قلب بالاسم ولا بالرقم" style="margin-bottom:10px">
+          <div id="custList"></div>
+        </div>
+        <button class="mini red" id="btnBarberOut" style="margin-top:12px">خروج من اللوحة</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="social">
+  <div class="wrap">
+    <div class="sec-h"><span>FOLLOW</span><h2>تابعنا</h2><p>كل الحسابات ديال الصالون في بلاصة وحدة.</p></div>
+    <div class="social">
+      <a href="https://www.tiktok.com/@medam60" target="_blank" rel="noopener"><span>🎵</span>تيك توك<br><small style="color:#9a958c">@medam60</small></a>
+      <a href="https://www.instagram.com/aminemed795" target="_blank" rel="noopener"><span>📸</span>إنستغرام<br><small style="color:#9a958c">@aminemed795</small></a>
+      <a href="https://www.facebook.com/search/top?q=Berber%20Amine" target="_blank" rel="noopener"><span>📘</span>فيسبوك<br><small style="color:#9a958c">Berber Amine</small></a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-h"><span>CONTACT</span><h2>راسل الحلاق</h2></div>
+    <div class="form">
+      <div class="hint" style="margin-bottom:6px">كتب رسالتك وكتوصل مباشرة لواتساب الأمين.</div>
+      <label>الاسم</label><input id="msgName" placeholder="سميتك">
+      <label>الهاتف</label><input id="msgPhone" type="tel" inputmode="tel" placeholder="06XXXXXXXX">
+      <label>الرسالة</label><textarea id="msgText" rows="3" placeholder="بغيت موعد، سؤال، اقتراح…"></textarea>
+      <button class="btn" id="btnMsgSend" style="width:100%;margin-top:10px">صيفط الرسالة</button>
+      <div class="hint" id="msgRes" style="margin-top:8px"></div>
+    </div>
+  </div>
+</section>
+
+<section id="location">
+  <div class="wrap">
+    <div class="sec-h"><span>LOCATION</span><h2>فين كاين الصالون؟</h2></div>
+    <div class="info">
+      <div><b>العنوان</b>الصخيرات · عين الحياة — حدى السوبر ماركت، قبالة المقهى</div>
+      <div><b>الحلاق</b>الشهب محمد أمين</div>
+      <div><b>الهاتف / واتساب</b><a href="tel:+212616655918" style="color:#e8c766;text-decoration:none">0616 655 918</a></div>
+    </div>
+    <div class="mapbox"><iframe src="https://maps.google.com/maps?q=%D8%B9%D9%8A%D9%86%20%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9%D8%8C%20%D8%A7%D9%84%D8%B5%D8%AE%D9%8A%D8%B1%D8%A7%D8%AA%D8%8C%20%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8&z=17&hl=ar&output=embed" loading="lazy"></iframe></div>
+    <div style="display:flex;gap:8px;margin-top:12px">
+      <a class="btn" style="flex:1" href="https://www.google.com/maps/dir/?api=1&destination=%D8%B9%D9%8A%D9%86%20%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9%D8%8C%20%D8%A7%D9%84%D8%B5%D8%AE%D9%8A%D8%B1%D8%A7%D8%AA%D8%8C%20%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8" target="_blank" rel="noopener">🧭 الاتجاهات</a>
+      <a class="btn ghost" style="flex:1" href="https://wa.me/212616655918" target="_blank" rel="noopener">💬 واتساب</a>
+    </div>
+  </div>
+</section>
+
+<footer>Berber Amine · الصخيرات · عين الحياة — كود بار الصالون<br>بطاقة الولاء: 7 حلاقات = الثامنة فابور</footer>
+
+<script>
+var API='https://superagent-cc34a3f0.base44.app/functions/salonloyalty';
+var NEEDED=7;
+function $(id){return document.getElementById(id)}
+function norm(p){p=String(p||'').replace(/[^0-9+]/g,'');if(p.indexOf('+212')===0)p='0'+p.slice(4);else if(p.indexOf('212')===0)p='0'+p.slice(3);return p}
+function toast(m){var d=document.createElement('div');d.className='toast';d.textContent=m;document.body.appendChild(d);setTimeout(function(){d.remove()},2600)}
+async function api(payload){
+  var r=await fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+  return r.json();
+}
+/* ---------- tabs ---------- */
+$('tabCust').onclick=function(){$('tabCust').classList.add('on');$('tabBarber').classList.remove('on');$('custView').classList.remove('hide');$('barberView').classList.add('hide')};
+$('tabBarber').onclick=function(){$('tabBarber').classList.add('on');$('tabCust').classList.remove('on');$('barberView').classList.remove('hide');$('custView').classList.add('hide')};
+
+/* ---------- customer ---------- */
+function renderCard(c){
+  $('loginBox').classList.add('hide');
+  $('cardBox').classList.remove('hide');
+  $('cName').textContent=c.name;
+  $('cPhone').textContent=c.phone;
+  $('cCode').textContent=c.code;
+  var h='';
+  for(var i=0;i<NEEDED;i++){ h+='<div class="slot '+(i<c.stamps?'on':'')+'">'+(i<c.stamps?'✂':'')+'</div>' }
+  h+='<div class="slot free '+(c.freeReady?'win':'')+'">'+(c.freeReady?'🎁<br>فابور':'8<br>فابور')+'</div>';
+  $('slots').innerHTML=h;
+  $('progBar').style.width=Math.round(c.stamps/NEEDED*100)+'%';
+  $('cStatus').textContent=c.freeReady?'🎉 الحلاقة الثامنة فابور!':('باقي '+c.remaining+' حلاقات');
+  $('cVisits').textContent=c.totalVisits+' زيارة';
+  $('cQr').src='https://api.qrserver.com/v1/create-qr-code/?size=220x220&data='+encodeURIComponent(c.code);
+  localStorage.setItem('ba_phone',c.phone);
+  localStorage.setItem('ba_name',c.name);
+}
+$('btnOpen').onclick=async function(){
+  var name=$('inName').value.trim(), phone=norm($('inPhone').value);
+  if(name.length<2){$('loginMsg').textContent='كتب سميتك كاملة';return}
+  if(phone.length<9){$('loginMsg').textContent='الرقم ناقص';return}
+  $('loginMsg').textContent='كنفتح البطاقة…';
+  var d=await api({action:'login',name:name,phone:phone});
+  if(d.ok){$('loginMsg').textContent='';renderCard(d.card)} else {$('loginMsg').textContent=d.error||'وقع خطأ'}
+};
+$('btnRefresh').onclick=async function(){
+  var phone=localStorage.getItem('ba_phone'); if(!phone)return;
+  var d=await api({action:'get',phone:phone});
+  if(d.ok){renderCard(d.card);toast('تحدثات البطاقة ✓')} else toast(d.error||'خطأ');
+};
+$('btnLogout').onclick=function(){localStorage.removeItem('ba_phone');localStorage.removeItem('ba_name');$('cardBox').classList.add('hide');$('loginBox').classList.remove('hide');$('inPhone').value=''};
+
+/* ---------- barber ---------- */
+var PIN='';
+$('btnPin').onclick=async function(){
+  PIN=$('inPin').value.trim();
+  if(!PIN){$('pinMsg').textContent='دخل الرمز';return}
+  var d=await api({action:'list',pin:PIN});
+  if(d.ok){$('pinBox').classList.add('hide');$('barberPanel').classList.remove('hide');localStorage.setItem('ba_pin',PIN);renderList(d.cards)} else {$('pinMsg').textContent=d.error||'الرمز غلط'}
+};
+$('btnStamp').onclick=async function(){
+  var p=norm($('bPhone').value); if(p.length<9){$('bMsg').textContent='الرقم ناقص';return}
+  var d=await api({action:'stamp',phone:p,pin:PIN});
+  if(d.ok){$('bMsg').textContent='تزاد طابع · '+d.card.name+' ('+d.card.stamps+'/7)'+(d.card.freeReady?' — 🎁 الحلاقة الثامنة فابور':'')} else $('bMsg').textContent=d.error||'خطأ';
+  loadList();
+};
+$('btnRedeem').onclick=async function(){
+  var p=norm($('bPhone').value); if(p.length<9){$('bMsg').textContent='الرقم ناقص';return}
+  var d=await api({action:'redeem',phone:p,pin:PIN});
+  if(d.ok){$('bMsg').textContent='🎁 تخدمت الحلاقة المجانية · '+d.card.name} else $('bMsg').textContent=d.error||'خطأ';
+  loadList();
+};
+function renderList(cards){
+  cards=cards||[];
+  var q=($('bSearch').value||'').trim();
+  if(q) cards=cards.filter(function(c){return (c.name+' '+c.phone).indexOf(q)>-1});
+  if(!cards.length){$('custList').innerHTML='<div style="color:#9a958c;font-size:.82rem;text-align:center;padding:14px">ما كاين حتى زبون</div>';return}
+  $('custList').innerHTML=cards.map(function(c){
+    return '<div class="cust"><div><b>'+c.name+'</b><i>'+c.phone+' · '+c.stamps+'/7 · '+c.totalVisits+' زيارة'+(c.freeReady?' · 🎁 فابور':'')+'</i></div>'+
+    '<button class="mini" data-p="'+c.phone+'">+ طابع</button></div>';
+  }).join('');
+  Array.prototype.forEach.call(document.querySelectorAll('#custList .mini'),function(b){
+    b.onclick=function(){$('bPhone').value=b.dataset.p;$('btnStamp').click()};
+  });
+}
+async function loadList(){
+  var d=await api({action:'list',pin:PIN});
+  if(d.ok) renderList(d.cards);
+}
+$('btnList').onclick=loadList;
+$('bSearch').oninput=loadList;
+
+/* ---------- النسخة الاحتياطية ---------- */
+function bkSummary(d){
+  var lines=['نسخة احتياطية — Berber Amine','التاريخ: '+new Date().toLocaleString('ar-MA'),'عدد الزبناء: '+d.count,''];
+  (d.cards||[]).forEach(function(c,i){
+    lines.push((i+1)+'. '+c.name+' · '+c.phone+' · '+c.stamps+'/7 · زيارات: '+c.totalVisits+(c.freeReady?' · 🎁 فابور':''));
+  });
+  if((d.messages||[]).length){lines.push('','الرسائل:');(d.messages||[]).forEach(function(m){lines.push('• '+m.name+' ('+m.phone+'): '+m.text)})}
+  return lines.join('\n');
+}
+async function doBackup(){
+  var d=await api({action:'backup',pin:PIN});
+  if(!d.ok){$('bkMsg').textContent=d.error||'خطأ';return null}
+  return d;
+}
+$('btnBackupJson').onclick=async function(){
+  var d=await doBackup(); if(!d) return;
+  var blob=new Blob([JSON.stringify(d,null,2)],{type:'application/json'});
+  var a=document.createElement('a'); a.href=URL.createObjectURL(blob);
+  a.download='berber-amine-backup-'+new Date().toISOString().slice(0,10)+'.json'; a.click();
+  $('bkMsg').textContent='تحمل الملف: '+d.count+' زبون، '+d.messagesCount+' رسالة';
+};
+$('btnBackupWa').onclick=async function(){
+  var d=await doBackup(); if(!d) return;
+  var txt=bkSummary(d);
+  $('bkMsg').textContent='كنفتح واتساب الأمين… دوس على «صيفط» باش تتسجل عندك';
+  window.open('https://wa.me/212616655918?text='+encodeURIComponent(txt),'_blank');
+};
+
+/* ---------- رسالة للزبون ---------- */
+$('btnMsgSend').onclick=async function(){
+  var n=($('msgName').value||'').trim(), p=($('msgPhone').value||'').trim(), t=($('msgText').value||'').trim();
+  if(n.length<2||t.length<3){$('msgRes').textContent='كتب سميتك والرسالة';return}
+  var d=await api({action:'message',name:n,phone:p,text:t});
+  if(!d.ok){$('msgRes').textContent=d.error||'خطأ';return}
+  $('msgRes').textContent='وصلات رسالتك ✅ كنفتح واتساب باش توصل للأمين…';
+  window.open(d.wa,'_blank');
+  $('msgName').value='';$('msgPhone').value='';$('msgText').value='';
+};
+
+$('btnBarberOut').onclick=function(){localStorage.removeItem('ba_pin');PIN='';$('barberPanel').classList.add('hide');$('pinBox').classList.remove('hide');$('inPin').value=''};
+
+/* ---------- QR scanner ---------- */
+var scanStream=null, scanTimer=null, jsLoaded=false;
+function loadJsQR(){
+  return new Promise(function(res,rej){
+    if(window.jsQR) return res();
+    var s=document.createElement('script');
+    s.src='https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js';
+    s.onload=function(){res()}; s.onerror=rej;
+    document.head.appendChild(s);
+  });
+}
+function stopScan(){
+  if(scanTimer){clearInterval(scanTimer);scanTimer=null}
+  if(scanStream){scanStream.getTracks().forEach(function(t){t.stop()});scanStream=null}
+  $('scanBox').classList.add('hide');
+}
+$('scanStop').onclick=stopScan;
+$('btnScan').onclick=async function(){
+  try{
+    await loadJsQR();
+    scanStream=await navigator.mediaDevices.getUserMedia({video:{facingMode:'environment'}});
+    var v=$('scanVid'); v.srcObject=scanStream; await v.play();
+    $('scanBox').classList.remove('hide');
+    $('scanMsg').textContent='وجه الكاميرا على كود الزبون…';
+    var cv=$('scanCv'), ctx=cv.getContext('2d');
+    scanTimer=setInterval(async function(){
+      if(!scanStream||v.readyState!==4) return;
+      cv.width=v.videoWidth; cv.height=v.videoHeight;
+      ctx.drawImage(v,0,0,cv.width,cv.height);
+      var img=ctx.getImageData(0,0,cv.width,cv.height);
+      var code=window.jsQR(img.data,img.width,img.height);
+      if(code&&code.data){
+        var val=String(code.data).trim().toUpperCase();
+        stopScan();
+        $('scanMsg').textContent='كود: '+val+' — كنختم…';
+        var d=await api({action:'stampbycode',code:val,pin:PIN});
+        if(d.ok){ $('bMsg').textContent='✅ تزاد طابع · '+d.card.name+' ('+d.card.stamps+'/7)'+(d.card.freeReady?' — 🎁 الحلاقة الثامنة فابور':''); $('bPhone').value=d.card.phone; loadList(); }
+        else { $('bMsg').textContent=d.error||'كود ماشي صحيح'; }
+      }
+    },350);
+  }catch(e){
+    stopScan();
+    $('bMsg').textContent='ما قدرناش نحلو الكاميرا. عطيني الصلاحية ولا كتب الرقم بيدك.';
+  }
+};
+
+/* auto-login */
+(function(){
+  var p=localStorage.getItem('ba_phone');
+  if(p){ api({action:'get',phone:p}).then(function(d){ if(d.ok) renderCard(d.card) }) }
+  var savedPin=localStorage.getItem('ba_pin');
+  if(savedPin){PIN=savedPin;$('pinBox').classList.add('hide');$('barberPanel').classList.remove('hide');loadList()}
+})();
+</script>
+</body>
+</html>
